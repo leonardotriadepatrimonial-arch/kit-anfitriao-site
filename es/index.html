@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- AVISO INTERNO: los botones de compra apuntan a #CHECKOUT (data-checkout="pendiente"). Cambiar el href por el enlace de pedido de Digistore24 cuando el producto esté aprobado. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit Anfitrión 5 Estrellas | Plantillas para tu piso turístico</title>
+<link rel="alternate" hreflang="pt-PT" href="../pt/">
+<meta name="robots" content="index,follow">
+<meta name="description" content="Libro de bienvenida, carteles, checklists de limpieza, tarjetas y hojas de cuentas para tu alquiler vacacional. Editable gratis en Canva, Google Slides y Word. Pago único de 9 €.">
+<style>
+  :root{
+    --terracota:#C0613F; --terracota-osc:#9C4A2F; --arena:#F3E9DA; --arena-osc:#E6D5BC;
+    --oliva:#6B7A3A; --oliva-osc:#4F5A2A; --tinta:#2E2A25; --gris:#6E655B; --blanco:#FFFDF9;
+    --radio:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       color:var(--tinta);background:var(--blanco);line-height:1.6;font-size:17px;padding-bottom:84px}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;color:var(--tinta)}
+  h1{font-size:2rem;margin-bottom:.6em}
+  h2{font-size:1.6rem;margin-bottom:.7em}
+  h3{font-size:1.15rem;margin-bottom:.3em}
+  p{margin-bottom:1em}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  section{padding:56px 0}
+  .arena{background:var(--arena)}
+  .oliva{background:var(--oliva);color:var(--blanco)}
+  .oliva h2,.oliva h3{color:var(--blanco)}
+  .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;
+           color:var(--oliva-osc);background:var(--arena-osc);padding:4px 12px;border-radius:99px;margin-bottom:16px}
+  .lead{font-size:1.15rem;color:var(--gris)}
+  .btn{display:block;width:100%;text-align:center;background:var(--terracota);color:#fff;text-decoration:none;
+       font-weight:700;font-size:1.1rem;padding:18px 20px;border-radius:var(--radio);
+       box-shadow:0 6px 18px rgba(192,97,63,.3);transition:background .2s}
+  .btn:hover,.btn:focus{background:var(--terracota-osc)}
+  .btn small{display:block;font-weight:400;font-size:.85rem;opacity:.9}
+  .nota{font-size:.85rem;color:var(--gris);text-align:center;margin-top:10px}
+  .img{background:var(--arena-osc);border:2px dashed #C9B596;border-radius:var(--radio);
+       display:flex;align-items:center;justify-content:center;text-align:center;color:var(--gris);
+       font-size:.85rem;padding:12px;aspect-ratio:4/3;margin:16px 0}
+  .img.alta{aspect-ratio:4/5}
+  img.foto{display:block;width:100%;height:auto;border-radius:var(--radio);margin:16px 0;background:var(--arena-osc)}
+  ul.check{list-style:none}
+  ul.check li{padding-left:30px;position:relative;margin-bottom:.6em}
+  ul.check li::before{content:"✓";position:absolute;left:0;color:var(--oliva);font-weight:700}
+  ul.cruz li::before{content:"✕";color:var(--terracota)}
+  .tarjeta{background:var(--blanco);border-radius:var(--radio);padding:22px;margin-bottom:18px;
+           box-shadow:0 2px 10px rgba(46,42,37,.07)}
+  .pasos{counter-reset:paso}
+  .paso{position:relative;padding-left:58px;margin-bottom:26px}
+  .paso::before{counter-increment:paso;content:counter(paso);position:absolute;left:0;top:0;width:42px;height:42px;
+       border-radius:50%;background:var(--terracota);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .precio{text-align:center}
+  .precio .grande{font-family:Georgia,serif;font-size:3.4rem;color:var(--terracota);font-weight:700;line-height:1}
+  .precio .unico{color:var(--gris);margin-bottom:20px}
+  .garantia{border:2px solid var(--oliva);border-radius:var(--radio);padding:24px;text-align:center}
+  .sello{width:84px;height:84px;border-radius:50%;background:var(--oliva);color:#fff;margin:0 auto 14px;
+         display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem;line-height:1.1}
+  details{background:var(--blanco);border-radius:var(--radio);padding:16px 18px;margin-bottom:12px;
+          box-shadow:0 1px 6px rgba(46,42,37,.06)}
+  summary{font-weight:700;cursor:pointer;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;color:var(--terracota);font-size:1.2rem}
+  details[open] summary::after{content:"–"}
+  details p{margin:12px 0 0}
+  .barra{position:fixed;left:0;right:0;bottom:0;background:rgba(255,253,249,.97);border-top:1px solid var(--arena-osc);
+         padding:10px 16px;z-index:10}
+  .barra .btn{max-width:520px;margin:0 auto;padding:14px;font-size:1rem}
+  footer{background:var(--tinta);color:#CFC6BA;font-size:.8rem;padding:32px 0}
+  footer a{color:#CFC6BA}
+  @media(min-width:760px){
+    h1{font-size:2.6rem} h2{font-size:2rem}
+    .rejilla{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .rejilla .tarjeta{margin-bottom:0}
+  }
+</style>
+</head>
+<body>
+
+<!-- 1. GANCHO -->
+<header class="arena">
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Para anfitriones de pisos turísticos y casas rurales</span>
+      <h1>Deja de responder las mismas preguntas. Que tu alojamiento hable por ti.</h1>
+      <p class="lead">El <strong>Kit Anfitrión 5 Estrellas</strong> reúne libro de bienvenida, 31 carteles, checklists de limpieza, tarjetas y hojas de cuentas, listos para poner tu nombre y tus datos. Editas gratis en Canva, Google Slides o Word. Pago único de 9 €.</p>
+      <img class="foto" src="img/kit.jpg" width="1200" height="750" alt="Libro de bienvenida, cartel del wifi, versión para móvil y checklist del kit">
+      <a class="btn" href="#CHECKOUT" data-checkout="pendiente">Quiero el kit por 9 €<small>Pago único · Acceso inmediato</small></a>
+      <p class="nota">Funciona para Airbnb, Booking, Vrbo o reservas directas.</p>
+    </div>
+  </section>
+</header>
+
+<!-- 2. PROBLEMA -->
+<section>
+  <div class="wrap">
+    <h2>¿Te suena alguna de estas?</h2>
+    <ul class="check cruz">
+      <li>«¿Cuál es la contraseña del wifi?» a las 23:40, cuando ya estás en la cama.</li>
+      <li>«¿Dónde se tira el vidrio?» «¿Cómo funciona la vitro?» «¿A qué hora es el check-out?»</li>
+      <li>Cada cambio de huéspedes, la duda de si se ha quedado algo sin limpiar o sin reponer.</li>
+      <li>Un salón bonito, pero sin un solo detalle que diga «aquí se te esperaba».</li>
+      <li>Ingresos y gastos repartidos entre el banco, notas del móvil y tickets en un cajón.</li>
+    </ul>
+    <p>Nada de esto es grave por separado. Juntos te roban horas cada semana y hacen que la estancia parezca menos cuidada de lo que realmente es.</p>
+    <p><strong>La solución no es trabajar más: es dejar la información escrita, bonita y a la vista.</strong> Eso es exactamente lo que trae este kit.</p>
+  </div>
+</section>
+
+<!-- 3. QUÉ VIENE -->
+<section class="arena">
+  <div class="wrap">
+    <span class="eyebrow">Qué incluye</span>
+    <h2>Todo lo que necesitas para que el huésped se sienta en casa</h2>
+    <div class="rejilla">
+      <div class="tarjeta">
+        <img class="foto" src="img/libro.jpg" width="1200" height="900" loading="lazy" alt="Portada y páginas interiores del libro de bienvenida">
+        <h3>Libro de bienvenida (impreso y digital)</h3>
+        <p>Normas de la casa, wifi, electrodomésticos, basura y reciclaje, check-out, recomendaciones del barrio y teléfonos útiles. Versión para imprimir y versión digital para enviar por enlace o QR.</p>
+      </div>
+      <div class="tarjeta">
+        <img class="foto" src="img/carteles.jpg" width="1200" height="900" loading="lazy" alt="Cuatro carteles del kit: wifi, normas, check-out y reciclaje">
+        <h3>31 carteles</h3>
+        <p>Wifi con espacio para tu QR, bienvenida, check-out, reciclaje, no fumar, silencio, aire acondicionado, piscina y más. En A4 y A5.</p>
+      </div>
+      <div class="tarjeta">
+        <img class="foto" src="img/checklists.jpg" width="820" height="615" loading="lazy" alt="Páginas de las checklists de limpieza">
+        <h3>Checklists de limpieza y cambio de huéspedes</h3>
+        <p>Por estancias, con reposición de consumibles y revisión final. Para ti o para tu equipo de limpieza.</p>
+      </div>
+      <div class="tarjeta">
+        <img class="foto" src="img/tarjetas.jpg" width="963" height="722" loading="lazy" alt="Tarjetas de bienvenida y carta de bienvenida">
+        <h3>Tarjetas y cartas</h3>
+        <p>6 tarjetas de bienvenida y de agradecimiento, carta de bienvenida, guía previa a la llegada y formulario de opinión.</p>
+      </div>
+      <div class="tarjeta">
+        <img class="foto" src="img/hojas.jpg" width="746" height="560" loading="lazy" alt="Ejemplo de hoja de ingresos y gastos">
+        <h3>Hojas de ingresos y gastos</h3>
+        <p>Dos hojas (.xlsx) para Excel o Google Sheets, para 1 alojamiento o para varios: reservas, gastos y comisiones, con resumen mensual y anual.</p>
+      </div>
+      <div class="tarjeta">
+        <img class="foto" src="img/empieza.jpg" width="820" height="615" loading="lazy" alt="Guía Empieza aquí">
+        <h3>Guía «Empieza aquí»</h3>
+        <p>Por dónde empezar, cómo editar cada plantilla y en qué orden ponerlo todo en tu alojamiento en una tarde.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. CÓMO FUNCIONA -->
+<section>
+  <div class="wrap">
+    <h2>Cómo funciona</h2>
+    <div class="pasos">
+      <div class="paso"><h3>Compras y descargas</h3><p>Justo después del pago recibes el enlace de descarga: un archivo ZIP con los PDF listos y los archivos editables (.pptx, .docx y .xlsx).</p></div>
+      <div class="paso"><h3>Editas con tus datos</h3><p>Importas el archivo en Canva o lo abres en Google Slides, PowerPoint o Word (sirven las versiones gratuitas) y cambias textos, colores y fotos.</p></div>
+      <div class="paso"><h3>Imprimes o compartes</h3><p>Imprime en casa o en una copistería, o envía el libro digital por enlace o QR antes de la llegada.</p></div>
+    </div>
+    <a class="btn" href="#CHECKOUT" data-checkout="pendiente">Quiero el kit por 9 €<small>Pago único · Sin suscripción</small></a>
+  </div>
+</section>
+
+<!-- 5. PARA QUIÉN ES / NO ES -->
+<section class="arena">
+  <div class="wrap">
+    <h2>¿Es para ti?</h2>
+    <div class="rejilla">
+      <div class="tarjeta">
+        <h3>Sí, si…</h3>
+        <ul class="check">
+          <li>Tienes uno o varios alojamientos de alquiler vacacional o estás a punto de abrir.</li>
+          <li>Quieres un aspecto cuidado sin pagar a un diseñador.</li>
+          <li>Te cansa repetir la misma información por mensaje.</li>
+          <li>Gestionas pisos de otros y necesitas un material ordenado.</li>
+        </ul>
+      </div>
+      <div class="tarjeta">
+        <h3>No, si…</h3>
+        <ul class="check cruz">
+          <li>Buscas un programa de gestión de reservas o una centralita de canales.</li>
+          <li>Necesitas asesoría sobre licencias turísticas o normativa: esto no lo es.</li>
+          <li>Esperas que unas plantillas, por sí solas, te traigan reservas.</li>
+          <li>No quieres dedicar ni una tarde a personalizar los textos.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPINIONES: añadir aquí solo opiniones reales de compradores, con su autorización. Por ahora no hay ninguna. -->
+
+<!-- 6. PRECIO -->
+<section class="oliva">
+  <div class="wrap precio">
+    <h2>Lo que cuesta hacerlo tú desde cero</h2>
+    <p>Redactar el libro, diseñar los carteles, montar las checklists y las hojas de cuentas lleva fácilmente varios fines de semana. Encargarlo a un diseñador suele costar bastante más que una noche de reserva.</p>
+    <p>Aquí lo tienes hecho, para editar en una tarde:</p>
+    <div class="grande">9 €</div>
+    <p class="unico">Pago único · IVA incluido · Acceso inmediato</p>
+    <a class="btn" href="#CHECKOUT" data-checkout="pendiente">Comprar el Kit Anfitrión 5 Estrellas<small>Menos que la tarifa de una limpieza</small></a>
+  </div>
+</section>
+
+<!-- 7. GARANTÍA -->
+<section>
+  <div class="wrap">
+    <div class="garantia">
+      <!-- 30 días: el vendedor lo cumple. Si la Digistore24 da un plazo mayor, el comprador recibe más (ver PLATAFORMA-PASSO-A-PASSO.md). -->
+      <div class="sello">30 días<br>de garantía</div>
+      <h2>Pruébalo sin riesgo</h2>
+      <p>Si en los 30 días siguientes a la compra el kit no te sirve, escríbenos y te devolvemos el dinero. Sin preguntas incómodas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. FAQ -->
+<section class="arena">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Necesito pagar Canva?</summary><p>No. Los archivos .pptx se importan en la versión gratuita de Canva o se abren en Google Slides o PowerPoint. Los textos vienen también en .docx para Word o Google Docs.</p></details>
+    <details><summary>¿Cómo recibo el kit?</summary><p>Justo después del pago ves el enlace de descarga y lo recibes también por correo. Es un archivo ZIP con todas las carpetas, una guía «Empieza aquí» y cada pieza en PDF y en formato editable.</p></details>
+    <details><summary>¿Está en español?</summary><p>Sí, todo el material está en español de España. Puedes traducir los textos a otros idiomas para tus huéspedes, porque todo es editable.</p></details>
+    <details><summary>¿Sirve para Airbnb y Booking?</summary><p>Sirve para cualquier alojamiento, lo publiques donde lo publiques. No es un producto oficial de ninguna plataforma de reservas.</p></details>
+    <details><summary>¿Me garantiza más reservas o mejores valoraciones?</summary><p>No. Las reservas y las valoraciones dependen de muchas cosas: ubicación, precio, limpieza, trato. El kit te ayuda a comunicar mejor y a no olvidar nada, que es lo que está en tu mano.</p></details>
+    <details><summary>¿Incluye información sobre licencias o normativa?</summary><p>No. Las normas cambian según la comunidad autónoma y el municipio. Para eso consulta con tu ayuntamiento o con un profesional.</p></details>
+    <details><summary>¿Es un pago único?</summary><p>Sí. Pagas una vez y conservas el acceso. No hay suscripción.</p></details>
+    <details><summary>¿Y el derecho de desistimiento?</summary><p>Al ser contenido digital con acceso inmediato, en el pago se te pide que aceptes empezar la descarga al momento, y con eso se pierde el desistimiento legal de 14 días. Aun así, tienes nuestra garantía de 30 días.</p></details>
+    <details><summary>¿Puedo usarlo en varios alojamientos?</summary><p>Sí, en todos los que gestiones tú. Lo que no puedes es revender las plantillas.</p></details>
+  </div>
+</section>
+
+<!-- CIERRE -->
+<section>
+  <div class="wrap">
+    <h2>Tu próximo huésped llega pronto</h2>
+    <p>Que encuentre el wifi en la pared, las normas claras y una nota de bienvenida esperándole. Tú, con menos mensajes y un cambio de huéspedes sin olvidos.</p>
+    <a class="btn" href="#CHECKOUT" data-checkout="pendiente">Quiero el kit por 9 €<small>Pago único · Garantía de 30 días</small></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Kit Anfitrión 5 Estrellas es un producto independiente. Airbnb, Booking y Vrbo son marcas de sus respectivos titulares y no patrocinan ni avalan este producto.</p>
+    <p>Vendedor: L I Santana · CNPJ 46.841.020/0001-96 · Brasil</p>
+    <p><!-- CAMBIAR: poner aquí el correo de soporte (no usar correo personal) y repetirlo en aviso-legal.html y privacidad.html -->Contacto: [EMAIL DE SOPORTE]</p>
+    <p><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a> · <a href="../pt/" hreflang="pt-PT">Português (Portugal)</a></p>
+  </div>
+</footer>
+
+<div class="barra"><a class="btn" href="#CHECKOUT" data-checkout="pendiente">Kit Anfitrión 5 Estrellas · 9 €</a></div>
+
+</body>
+</html>
