@@ -22,7 +22,7 @@
 <body>
 <div class="top">Tu pedido está confirmado. Antes de ir a la descarga, mira esto: precio especial solo para clientes.</div>
 <div class="wrap">
-<!-- CAMBIAR: los href "#UPSELL-SI" y "#UPSELL-NO" por los enlaces que da la Digistore24 para esta página (ver es/venda/PLATAFORMA-PASSO-A-PASSO.md). -->
+<!-- Botón de upsell de la Digistore24 (versión segura para la UE), configurado el 07/12/2026 en el producto 785078 -> 785081. -->
 <h1>¿Y si, además de recibir bien a tus huéspedes, te ayudamos a que vuelvan?</h1>
 <h2>Kit Marketing y Reservas Directas</h2>
 <p>Ya tienes el alojamiento preparado. El siguiente paso es darlo a conocer y mantener el contacto con quien ya se alojó contigo. Este kit te da el material hecho:</p>
@@ -34,10 +34,10 @@
 </ul>
 <p>En PDF y en .docx, para editar en Word o Google Docs.</p>
 <p class="precio">27 €</p><p class="unico">Pago único · IVA incluido</p>
-<a class="btn" href="#UPSELL-SI" data-checkout="pendiente">Sí, añadir a mi pedido por 27 €</a>
+<digistore-upsell-button template="light"></digistore-upsell-button>
 <p class="aviso">Al pulsar el botón, se cobrarán 27 € (IVA incluido) en la misma tarjeta o método de pago que acabas de usar, sin volver a introducir los datos. Pago único, sin suscripción.</p>
-<a class="no" href="#UPSELL-NO">No, gracias. Prefiero seguir sin el material de marketing.</a>
 </div>
 <footer>L I Santana · CNPJ 46.841.020/0001-96 · Brasil · [EMAIL DE SOPORTE] · <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></footer>
+<script src="https://www.digistore24-scripts.com/service/digistore.js"></script><script>digistoreUpsell()</script>
 </body>
 </html>
